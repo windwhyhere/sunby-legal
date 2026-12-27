@@ -1,0 +1,113 @@
+:root {
+  --bg: #F4EDE2;
+  --card: #FFF9ED;
+  --ink: #2C2119;
+  --muted: #6E5B4C;
+  --accent: #197B48;
+  --border: #E5D9C6;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.75;
+}
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.brand {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+nav a:hover, nav a.active {
+  color: var(--accent);
+}
+.lang-btn {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--accent);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 28px 26px;
+  box-shadow: 0 8px 24px rgba(44, 33, 25, 0.05);
+}
+h1 {
+  margin: 0 0 6px;
+  font-size: 26px;
+  line-height: 1.3;
+}
+.updated {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0 0 22px;
+}
+h2 {
+  font-size: 17px;
+  margin: 22px 0 8px;
+  color: var(--accent);
+}
+p, li {
+  font-size: 15px;
+  margin: 0 0 10px;
+}
+ul { padding-left: 20px; margin: 0 0 12px; }
+a { color: var(--accent); }
+.pill-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+.pill-card {
+  display: block;
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: #FFFDF7;
+  border: 1px solid var(--border);
+  text-decoration: none;
+  color: var(--ink);
+}
+.pill-card strong { display: block; color: var(--accent); margin-bottom: 4px; }
+.pill-card span { font-size: 13px; color: var(--muted); }
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 28px;
+}
+[data-lang="zh"] .en, [data-lang="en"] .zh { display: none; }
